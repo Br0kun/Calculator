@@ -1,0 +1,61 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Br0k Calculator</title>
+    <link rel="stylesheet" href="free.css" />
+    
+  </head>
+  <body>
+    <div id="calculator">
+      <input id="display" readonly />
+
+      <div id="keys" class="iphone-grid">
+        <button class="btn light" onclick="clearDisplay()">AC</button>
+        <button class="btn light" onclick="appendToDisplay('(')">(</button>
+        <button class="btn light" onclick="appendToDisplay(')')">)</button>
+        <button class="btn op" onclick="appendToDisplay('/')">÷</button>
+
+        <button class="btn" onclick="appendToDisplay('7')">7</button>
+        <button class="btn" onclick="appendToDisplay('8')">8</button>
+        <button class="btn" onclick="appendToDisplay('9')">9</button>
+        <button class="btn op" onclick="appendToDisplay('*')">×</button>
+
+        <button class="btn" onclick="appendToDisplay('4')">4</button>
+        <button class="btn" onclick="appendToDisplay('5')">5</button>
+        <button class="btn" onclick="appendToDisplay('6')">6</button>
+        <button class="btn op" onclick="appendToDisplay('-')">−</button>
+
+        <button class="btn" onclick="appendToDisplay('1')">1</button>
+        <button class="btn" onclick="appendToDisplay('2')">2</button>
+        <button class="btn" onclick="appendToDisplay('3')">3</button>
+        <button class="btn op" onclick="appendToDisplay('+')">+</button>
+
+        <button class="btn zero" onclick="appendToDisplay('0')">0</button>
+        <button class="btn" onclick="appendToDisplay('.')">.</button>
+        <button class="btn eq" onclick="calculate()">=</button>
+        <button class="btn op history-btn" onclick="openHistory()">
+            <span class="clock"></span>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- History Popup -->
+    <div id="historyModal" class="modal">
+      <div class="modal-box">
+        <div class="modal-header">
+          <h3>Historique</h3>
+          <button class="close-btn" onclick="closeHistory()">✖</button>
+        </div>
+        <div id="historyItems" class="modal-body"></div>
+      </div>
+    </div>
+
+     <script src="script.js"></script>
+  
+
+  </body>
+</html>
